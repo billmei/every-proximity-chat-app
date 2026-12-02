@@ -49,6 +49,7 @@ These apps can be run directly in the browser.
 - [Reslash](https://reslash.co): Proximity-based avatar chat with a virtual background and embeddable objects
 - [Skittish](https://skittish.com/): 3D audio-only proximity chat with cute animals and real-time object placement
 - [Sococo](https://sococo.com): Online remote work collaboration space for enterprise
+- [SoWork](https://www.sowork.com): Virtual office for remote teams where people and their AI agents work in one shared space
 - [SpatialChat](https://spatial.chat): Proximity-based avatar chat with a virtual background and embeddable objects
 - [Speakeasy](https://speakeasy.co/): Easily host an event to hang out with your friends
 - [Spot](https://www.spot.xyz): Fully customizable virtual office space
